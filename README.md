@@ -1,7 +1,7 @@
 <p align="center">
   <img src="docs/images/Nexora AI Sparkle Logo (1).png"
        alt="Nexora AI Logo"
-       width="450"/>
+       width="400"/>
 </p>
 
 **English** | [Arabic](README.ar.md)
