@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="docs/images/Nexora AI Sparkle Logo (1).png"
+       alt="Nexora AI Logo"
+       width="450"/>
+</p>
+
 **English** | [Arabic](README.ar.md)
 
 # AI-Powered Customer Support Agent
