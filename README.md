@@ -1,16 +1,34 @@
+**English** | [Arabic](README.ar.md)
+
 <p align="center">
   <img src="docs/images/Nexora AI Sparkle Logo (1).png"
        alt="Nexora AI Logo"
        width="400"/>
 </p>
 
-**English** | [Arabic](README.ar.md)
+
+
+
 
 <h2 align="center">Technologies & Tools Used</h2>
 
 <p align="center">
-  <img src="https://skill-icons-v2.vercel.app/api/icons?i=n8n,postgresql,docker,openai,git,github&perline=6" height="85" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/pgvector-008080?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Google_Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
 </p>
+
+
+
+
+
+
 
 # AI-Powered Customer Support Agent
 
