@@ -150,9 +150,9 @@ In n8n, create a **Postgres** credential:
 | Host | `db-rag` |
 | Port | `5432` |
 | Database | `rag_db` |
-| User | `rag_user` |
-| Password | the value in your `.env` |
-| SSL | Disable (local use) |
+| User | XXXXXXXXXXXX |
+| Password | XXXXXXXXXXXX |
+| SSL | Disable |
 
 If n8n is not running in Docker, use Host `localhost` and Port `5433` instead.
 
