@@ -5,6 +5,7 @@
        alt="Nexora AI Logo"
        width="400"/>
 </p>
+
 <h2 align="center">Technologies & Tools Used</h2>
 <p align="center">
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
@@ -17,8 +18,13 @@
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
   <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
 </p>
-# AI-Powered Customer Support Agent
+
+
+<h1 align="center">AI-Powered Customer Support Agent</h1>
+
 A multimodal customer support agent for **Telegram**, built with **n8n**, **OpenAI**, and **PostgreSQL + pgvector**. It understands text, voice notes and images, answers from your own documents using Retrieval-Augmented Generation (RAG), and remembers the conversation.
+
+
 ## Features
 
 - **Telegram bot** that receives client messages and replies automatically
