@@ -8,6 +8,11 @@
 
 # AI-Powered Customer Support Agent
 
+
+### Technologies & Tools Used
+
+![My Tech Stack](https://skill-icons-v2.vercel.app/api/icons?i=n8n,python,postgresql,docker,openai,googlecloud,telegram,git,github)
+
 A multimodal customer support agent for **Telegram**, built with **n8n**, **OpenAI**, and **PostgreSQL + pgvector**. It understands text, voice notes and images, answers from your own documents using Retrieval-Augmented Generation (RAG), and remembers the conversation.
 
 ## Features
