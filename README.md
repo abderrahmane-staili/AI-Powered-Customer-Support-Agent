@@ -116,7 +116,7 @@ flowchart LR
 ### 1. Start the database
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/ai-powered-customer-support-agent.git
+git clone https://github.com/abderrahmane-staili/AI-Powered-Customer-Support-Agent.git
 cd ai-powered-customer-support-agent
 cp .env.example .env        # Windows PowerShell: copy .env.example .env
 ```
