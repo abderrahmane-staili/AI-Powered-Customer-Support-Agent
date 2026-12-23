@@ -1,25 +1,30 @@
+version: '3.8'
+
 services:
-  db-rag:
-    image: pgvector/pgvector:pg16
-    container_name: DB.rag
-    restart: unless-stopped
+  n8n:
+    container_name: n8n
+    image: docker.n8n.io/n8nio/n8n
+    restart: always
     ports:
-      - "5433:5432"
+      - "5678:5678"
+
     environment:
-      POSTGRES_DB: ${POSTGRES_DB}
-      POSTGRES_USER: ${POSTGRES_USER}
-      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      - N8N_HOST=n8ninstance.bmo-n8n.buzz
+      - N8N_PORT=5678
+      - N8N_PROTOCOL=https
+      - NODE_ENV=production
+      - WEBHOOK_URL=https://n8ninstance.bmo-n8n.buzz/
+      - N8N_ENFORCE_SETTINGS_FILE_PERMISSIONS=false
+      - N8N_DEFAULT_BINARY_DATA_MODE=filesystem
+      - N8N_BLOCK_FILE_ACCESS=false
+      - N8N_RESTRICT_FILE_ACCESS_TO=/files
     volumes:
-      - DB_rag_data:/var/lib/postgresql/data
-      # Runs only the first time, when the volume is empty
-      - ./database/setup.sql:/docker-entrypoint-initdb.d/setup.sql:ro
-    networks:
-      - rag-network
+      - n8n_data:/home/node/.n8n
+      - "C:/Users/dell/Desktop:/files/Desktop"
+      - "C:/Users/dell/Pictures:/files/Pictures"
+      - "C:/Users/dell/Downloads:/files/Downloads"
+      - "C:/Users/dell/Documents:/files/Documents"
 
 volumes:
-  DB_rag_data:
-
-# Connect your n8n container to this network, then use host "db-rag", port 5432
-networks:
-  rag-network:
-    name: rag-network
+  n8n_data:
+    external: true
