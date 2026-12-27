@@ -202,32 +202,7 @@ In both PGVector nodes (ingestion and search):
 
 
 
-### Document Ingestion :
 
-| Node | Purpose |
-|---|---|
-| Watch Drive Folder | Starts the workflow when a PDF is added or updated in Google Drive |
-| Download PDF | Downloads the file from Google Drive |
-| Extract PDF Text | Extracts plain text from the PDF |
-| Document Loader | Splits the text into chunks |
-| Embeddings (Ingestion) | Turns each chunk into a vector |
-| Save to Vector DB | Stores chunks and vectors in PostgreSQL |
-
-### Telegram Support Agent
-
-| Node | Purpose |
-|---|---|
-| Receive Client Message | Receives every message sent to the Telegram bot |
-| Route by Message Type | Sends text, voice and image messages to their own branch |
-| Prepare Text Message | Formats text messages for the agent |
-| Get Voice File / Transcribe Voice | Downloads a voice note and converts it to text |
-| Get Image File / Describe Image | Downloads an image and describes it in text |
-| Customer Support Agent | Reasons over the question, memory and knowledge base, then answers |
-| Main Chat Model / Fallback Chat Model | Primary model and backup model |
-| Conversation Memory | Keeps recent conversation context |
-| Knowledge Base Search | Agent tool that runs semantic search on the documents table |
-| Embeddings (Search) | Turns the client's question into a vector |
-| Reply to Client | Sends the answer back on Telegram |
 
 ## Everyday commands
 
@@ -244,24 +219,6 @@ Backup and restore:
 docker exec DB.rag pg_dump -U rag_user -d rag_db > rag_backup.sql
 cat rag_backup.sql | docker exec -i DB.rag psql -U rag_user -d rag_db
 ```
-
-## Troubleshooting
-
-| Problem | Fix |
-|---|---|
-| `extension "vector" is not available` | You are using a plain `postgres` image. Use `pgvector/pgvector:pg16`, as in `docker-compose.yml` |
-| `database "db-rag" does not exist` in n8n | `db-rag` was typed in the **Database** field. It belongs in **Host**. Database is `rag_db` |
-| n8n cannot connect | Make sure n8n is on `rag-network`, or use `host.docker.internal` / `localhost` with port `5433` |
-| `column "text" does not exist` | Set the Content Column to `content` in the PGVector node |
-| Dimension mismatch error | The embeddings model does not output 1536 dimensions. Change `VECTOR(1536)` in `database/setup.sql` or change the model |
-| Agent answers do not use the documents | Search and ingestion use different embeddings models, or the tool description is missing |
-
-## Security
-
-- Never commit `.env`, API keys, Telegram tokens, passwords or credentials.
-- Workflow exports do not contain credential secrets, but check every JSON file before pushing (see `workflows/README.md`).
-- Do not expose the PostgreSQL port to the internet.
-- Rotate any key or password that has appeared in a screenshot or a chat.
 
 ## License
 
