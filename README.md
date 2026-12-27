@@ -187,7 +187,7 @@ In both PGVector nodes (ingestion and search):
 3. Activate the chat workflow and send a message to your Telegram bot.
 4. Ask something that is in your PDF, then ask something that is not. The agent should answer the first from the documents and admit it does not know the second.
 
-## Workflow reference
+## Workflow image :
 
 
 
@@ -202,7 +202,7 @@ In both PGVector nodes (ingestion and search):
 
 
 
-### Document Ingestion
+### Document Ingestion :
 
 | Node | Purpose |
 |---|---|
