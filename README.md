@@ -189,6 +189,19 @@ In both PGVector nodes (ingestion and search):
 
 ## Workflow reference
 
+
+
+
+<p align="center">
+  <img src="./docs/images/image.png" alt="AI-Powered Customer Support Agent" width="900">
+</p>
+
+
+
+
+
+
+
 ### Document Ingestion
 
 | Node | Purpose |
